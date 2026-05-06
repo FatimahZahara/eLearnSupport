@@ -2,12 +2,19 @@
 
 Welcome to the Blackboard support site for academic staff.
 
-This site provides guidance on:
+This site provides structured guidance for:
 
-- Course content management
-- Assignments and assessments
-- Grading and feedback
-- Communication tools
-- Troubleshooting common issues
+## Course Content
+Uploading materials and managing visibility.
 
-This knowledge base is used to support Copilot Studio agents.
+## Assignments
+Creating and managing assessments.
+
+## Grading
+Using Gradebook and providing feedback.
+
+## Communication
+Announcements and student notifications.
+
+## Troubleshooting
+Common issues and solutions.
