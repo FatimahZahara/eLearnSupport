@@ -1,20 +1,20 @@
-# Blackboard Support Knowledge Base
+# eLearn (Blackboard) Support Knowledge Base
 
-Welcome to the Blackboard support site for academic staff.
+Welcome to the eLearn support site for eLearn users.
 
 This site provides structured guidance for:
 
 ## Course Content
 Uploading materials and managing visibility.
 
-## Assignments
+## Assignments & Assessments
 Creating and managing assessments.
 
-## Grading
+## Grading & Feedback
 Using Gradebook and providing feedback.
 
-## Communication
+## Academic Communication
 Announcements and student notifications.
 
-## Troubleshooting
+## Common Teaching Issues & Troubleshooting
 Common issues and solutions.
